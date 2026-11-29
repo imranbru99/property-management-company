@@ -250,5 +250,7 @@ Staff: leasing and work-order updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
